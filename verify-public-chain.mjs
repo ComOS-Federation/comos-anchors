@@ -133,10 +133,10 @@ export const CHAINS = {
           e.amount_commitment, e.evidence_commitment, e.origin, e.at, e.appended_at, e.prev_hash,
         ],
         check: (e) => {
-          if (!['settled', 'refund', 'complaint_unresolved', 'complaint_resolved', 'dispute_lost', 'owner_changed'].includes(e.kind)) return `unknown kind '${e.kind}'`;
+          if (!['settled', 'refund', 'complaint_unresolved', 'complaint_resolved', 'dispute_lost', 'owner_changed', 'impostor_decision'].includes(e.kind)) return `unknown kind '${e.kind}'`;
           if (!['coms', 'stripe', 'x402', 'none'].includes(e.rail)) return `unknown rail '${e.rail}'`;
-          // CO 773: rail "none" goes with kind "owner_changed", and only with it.
-          if ((e.kind === 'owner_changed') !== (e.rail === 'none')) return `rail '${e.rail}' does not go with kind '${e.kind}'`;
+          // CO 773, CO 814: rail "none" goes with kind "owner_changed" or "impostor_decision", and only with them.
+          if ((e.kind === 'owner_changed' || e.kind === 'impostor_decision') !== (e.rail === 'none')) return `rail '${e.rail}' does not go with kind '${e.kind}'`;
           if (!['same_root', 'other_root', 'unattributed'].includes(e.counterparty)) return `unknown counterparty '${e.counterparty}'`;
           if (!['witnessed', 'backfilled'].includes(e.origin)) return `unknown origin '${e.origin}'`;
           for (const f of ['amount_commitment', 'evidence_commitment']) {
