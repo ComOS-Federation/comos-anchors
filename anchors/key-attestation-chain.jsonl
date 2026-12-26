@@ -475,3 +475,4 @@
 {"anchored_at":"2026-12-24T19:56:15Z","seq":1379,"entry_hash":"cab7d4f10c998f3324da58b0f90ab0453014bf39ab8df44112a3565a8368696a","source":"https://mcp.comos-gateway.com/.well-known/key-attestation-chain"}
 {"anchored_at":"2026-12-25T00:08:09Z","seq":1384,"entry_hash":"2cadd55021b7b86c718f9c7cfc3df8fc2f9212d86840db75bb75d0a1092372a6","source":"https://mcp.comos-gateway.com/.well-known/key-attestation-chain"}
 {"anchored_at":"2026-12-25T13:35:21Z","seq":1385,"entry_hash":"e82431f3e3f9860cf564addc73cdd72f3ac9278ce2ff15c5d42faf33267ab7b9","source":"https://mcp.comos-gateway.com/.well-known/key-attestation-chain"}
+{"anchored_at":"2026-12-26T05:43:17Z","seq":1390,"entry_hash":"ee28ef061611bd5abeaa04fb684c6aff2a10900183d22d363f98b2a1378eaf11","source":"https://mcp.comos-gateway.com/.well-known/key-attestation-chain"}
