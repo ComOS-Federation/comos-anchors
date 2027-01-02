@@ -114,3 +114,4 @@
 {"anchored_at":"2027-01-01T22:40:50Z","seq":10191,"entry_hash":"7acafae011e9b9e441bc13125ef4a1d8190c06e349068dbc636de55505c38cfa","source":"https://mcp.comos-gateway.com/.well-known/tool-invocation-log"}
 {"anchored_at":"2027-01-02T03:23:14Z","seq":10245,"entry_hash":"7c41a6f129bf64c6848b2fb15f12159b1ab57d90f8c2e8a6524e82ae523141bf","source":"https://mcp.comos-gateway.com/.well-known/tool-invocation-log"}
 {"anchored_at":"2027-01-02T11:22:21Z","seq":10325,"entry_hash":"513ec66d30984a0ad350f5b0c728b6728a753bfac2d60bb1a30d72f584282ff5","source":"https://mcp.comos-gateway.com/.well-known/tool-invocation-log"}
+{"anchored_at":"2027-01-02T18:16:41Z","seq":10393,"entry_hash":"eb18807852e2e4f0959c8fe4746d4af6a4763093aeaecd3e52e18115171dff44","source":"https://mcp.comos-gateway.com/.well-known/tool-invocation-log"}
